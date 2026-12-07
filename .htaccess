@@ -1,0 +1,7 @@
+# MISCONFIGURATION (intentional): directory listing left ON, and no
+# security headers set. This is a deliberately weak config for a
+# vulnerable test lab — do NOT copy this .htaccess to a real project.
+
+Options +Indexes
+
+# No X-Frame-Options, no CSP, no X-Content-Type-Options set on purpose.
